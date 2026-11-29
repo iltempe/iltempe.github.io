@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs><clipPath id="lens"><circle cx="86" cy="86" r="58"/></clipPath></defs>
+  <circle cx="86" cy="86" r="58" fill="#23262e"/>
+  <g clip-path="url(#lens)">
+    <rect x="20" y="20" width="140" height="140" fill="#9cc7e8"/>
+    <path d="M24 78 Q86 18 148 78 Z" fill="#f4f6f9"/>
+    <rect x="20" y="78" width="140" height="82" fill="#1f86c9"/>
+    <rect x="20" y="78" width="140" height="7" fill="#e9edf2"/>
+    <g stroke="#ffd27a" stroke-width="4" stroke-dasharray="7 5"><line x1="20" y1="99" x2="160" y2="99"/><line x1="20" y1="118" x2="160" y2="118"/><line x1="20" y1="137" x2="160" y2="137"/></g>
+    <path d="M30 110 q8 -6 16 0 t16 0" fill="none" stroke="#bfe3ff" stroke-width="3"/>
+    <path d="M96 128 q8 -6 16 0 t16 0" fill="none" stroke="#bfe3ff" stroke-width="3"/>
+  </g>
+  <circle cx="86" cy="86" r="58" fill="none" stroke="#ffffff" stroke-width="12"/>
+  <line x1="129" y1="129" x2="178" y2="178" stroke="#ffffff" stroke-width="20" stroke-linecap="round"/>
+  <line x1="129" y1="129" x2="140" y2="140" stroke="#ff6b5f" stroke-width="20" stroke-linecap="round"/>
+</svg>

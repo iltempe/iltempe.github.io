@@ -1,3 +1,9 @@
+- nome: "Osservatori civici di Prato"
+  anno: 2026
+  descrizione: "Indice degli osservatori sulle opere pubbliche di Prato: Piscina di Iolo, Piscina di via Roma e Sottopasso del Soccorso. Costi, tempi e rischi ricostruiti solo da atti ufficiali, con le fonti e i dati in CSV."
+  url: "/osservatori/"
+  tag: "civic"
+
 - nome: "Osservatorio Soccorso"
   anno: 2024
   descrizione: "Osservatorio civico sul raddoppio della Declassata a Prato tra via Marx e via Nenni. Raccoglie costi, tempi e atti ufficiali dall'annuncio ad oggi, confrontando le date promesse con quelle reali. Dati scaricabili in CSV con licenza aperta."

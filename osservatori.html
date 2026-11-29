@@ -1,0 +1,59 @@
+---
+layout: page
+title: Osservatori civici di Prato
+permalink: /osservatori/
+---
+
+<style>
+  .oss-intro { color: #666; font-size: 16px; line-height: 1.6; margin: -6px 0 28px; }
+  .oss-list { display: grid; gap: 18px; }
+  .oss-card {
+    display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 18px; align-items: start;
+    border: 1px solid #eee; border-left: 4px solid #c97d2e; border-radius: 8px;
+    padding: 20px; background: #fff; transition: box-shadow .2s;
+  }
+  .oss-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+  .oss-card img { width: 84px; height: 84px; display: block; }
+  .oss-card h3 { margin: 0; font-size: 20px; line-height: 1.25; }
+  .oss-card h3 a { color: #222; text-decoration: none; }
+  .oss-card h3 a:hover { color: #c97d2e; }
+  .oss-opera { color: #999; font-size: 14px; margin: 2px 0 10px; }
+  .oss-stato { color: #555; font-size: 15px; line-height: 1.55; margin: 0 0 12px; }
+  .oss-num { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 12px; }
+  .oss-num b { font-size: 22px; color: #222; white-space: nowrap; }
+  .oss-num span { font-size: 13px; color: #888; }
+  .oss-links { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; }
+  .oss-links a { font-weight: 600; color: #c97d2e; text-decoration: none; }
+  .oss-links a.sec { color: #999; }
+  .oss-links a:hover { color: #333; }
+  .oss-links small { color: #aaa; }
+  .oss-metodo { margin-top: 34px; font-size: 14px; color: #888; line-height: 1.6; border-top: 1px solid #eee; padding-top: 16px; }
+  @media (max-width: 520px) {
+    .oss-card { grid-template-columns: 56px minmax(0, 1fr); gap: 14px; padding: 16px; }
+    .oss-card img { width: 56px; height: 56px; }
+  }
+</style>
+
+<p class="oss-intro">Opere pubbliche di Prato seguite dall'annuncio a oggi: scopo, costi, cronoprogramma, rischi e dati mancanti, ricostruiti solo da atti ufficiali. Ogni dato ha la sua fonte e si scarica in CSV.</p>
+
+<div class="oss-list">
+{% assign oss = site.data.osservatori | sort: "aggiornato" | reverse %}
+{% for o in oss %}
+  <article class="oss-card">
+    <a href="{{ o.url }}" aria-hidden="true" tabindex="-1"><img src="{{ site.baseurl }}/assets/osservatori/{{ o.icona }}" alt=""></a>
+    <div>
+      <h3><a href="{{ o.url }}">{{ o.nome }}</a></h3>
+      <div class="oss-opera">{{ o.opera }}</div>
+      <p class="oss-stato">{{ o.stato }}</p>
+      <div class="oss-num"><b>{{ o.stima }}</b><span>stima a finire · {{ o.stima_nota }}</span></div>
+      <div class="oss-links">
+        <a href="{{ o.url }}">Apri l'osservatorio &rarr;</a>
+        <a class="sec" href="{{ o.repo }}">Dati e sorgenti</a>
+        <small>aggiornato al {{ o.aggiornato | date: "%d/%m/%Y" }}</small>
+      </div>
+    </div>
+  </article>
+{% endfor %}
+</div>
+
+<p class="oss-metodo">Metodo: per scopo, budget e tempi valgono solo delibere, determine, decreti e quadri economici; la stampa serve a trovare gli atti e compare a parte, tra le dichiarazioni. I dati che non esistono sono elencati come richieste di accesso agli atti. Licenza CC BY 4.0.</p>
