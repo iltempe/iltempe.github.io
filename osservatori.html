@@ -52,6 +52,7 @@ permalink: /osservatori/
       <div class="oss-links">
         <a href="{{ o.url }}">Apri l'osservatorio &rarr;</a>
         <a class="sec" href="{{ o.repo }}">Dati e sorgenti</a>
+        {% if o.video %}<a class="sec" href="{{ o.video }}">&#9654; Guarda il video</a>{% endif %}
         <small>aggiornato al {{ o.aggiornato | date: "%d/%m/%Y" }}</small>
       </div>
     </div>

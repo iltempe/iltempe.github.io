@@ -1,14 +1,15 @@
 # Osservatori civici su opere pubbliche di Prato. Per aggiungerne uno: una voce in più qui sotto
-# e la sua icona in assets/osservatori/. I numeri vengono dall'observatory.json di ciascun osservatorio.
+# e la sua icona in assets/osservatori/ (campo video facoltativo: link al video su YouTube). I numeri vengono dall'observatory.json di ciascun osservatorio.
 - nome: "Piscina di Iolo"
   opera: "Stadio del nuoto – nuova piscina olimpionica"
   icona: "piscina-iolo.svg"
-  stato: "Finanziamento PNRR da 6,5 milioni revocato nel 2026; progetto esecutivo rifatto da nuovi progettisti e coperto con fondi del Comune. Lavori non ancora avviati."
+  stato: "Finanziamento PNRR da 6,5 milioni revocato nel 2026; progetto esecutivo rifatto da nuovi progettisti e coperto con fondi del Comune. La stampa riporta la consegna del cantiere a fine ottobre, ma il verbale non è pubblicato."
   stima: "16 mln"
   stima_nota: "costo complessivo, invariato dal 2022"
-  aggiornato: "2026-11-29"
+  aggiornato: "2026-12-06"
   url: "https://iltempe.github.io/osservatorio-piscina-iolo/"
   repo: "https://github.com/iltempe/osservatorio-piscina-iolo"
+  video: "https://youtu.be/wtj62_XV9mI"
 
 - nome: "Piscina di via Roma"
   opera: "Riqualificazione della piscina Colzi-Martini"
@@ -28,4 +29,5 @@
   stima_nota: "progetto definitivo 2024 (31 mln nel 2017)"
   aggiornato: "2026-11-22"
   url: "https://iltempe.github.io/osservatorio-soccorso/"
+  video: "https://youtu.be/XpNfgYccgI4"
   repo: "https://github.com/iltempe/osservatorio-soccorso"
